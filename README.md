@@ -37,6 +37,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0338-counting-bits](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0338-counting-bits/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0476-number-complement](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0476-number-complement/) | Easy |
+| [0693-binary-number-with-alternating-bits](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [0868-binary-gap](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0868-binary-gap/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
