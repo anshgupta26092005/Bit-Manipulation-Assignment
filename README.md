@@ -37,6 +37,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [0868-binary-gap](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0868-binary-gap/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -68,6 +69,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | ------- | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
