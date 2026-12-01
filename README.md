@@ -40,6 +40,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0693-binary-number-with-alternating-bits](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [0868-binary-gap](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0868-binary-gap/) | Easy |
+| [1009-complement-of-base-10-integer](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
