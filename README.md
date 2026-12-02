@@ -7,6 +7,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0001-two-sum/) | Easy |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0088-merge-sorted-array/) | Easy |
@@ -79,6 +80,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
