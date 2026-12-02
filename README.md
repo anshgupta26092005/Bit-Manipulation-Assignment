@@ -14,6 +14,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Hash Table
@@ -27,6 +28,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0074-search-a-2d-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0278-first-bad-version](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0278-first-bad-version/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,6 +107,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
