@@ -13,6 +13,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0075-sort-colors](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0169-majority-element/) | Easy |
+| [0189-rotate-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0189-rotate-array/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -86,12 +87,14 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0027-remove-element](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0027-remove-element/) | Easy |
 | [0075-sort-colors](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0088-merge-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1089-duplicate-zeros](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1089-duplicate-zeros/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0231-power-of-two/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
