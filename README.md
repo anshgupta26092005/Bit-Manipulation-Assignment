@@ -96,6 +96,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0231-power-of-two/) | Easy |
+| [0319-bulb-switcher](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0319-bulb-switcher/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
@@ -125,4 +126,8 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0075-sort-colors/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
