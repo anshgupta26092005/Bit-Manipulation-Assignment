@@ -7,6 +7,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0027-remove-element/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -85,6 +86,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0027-remove-element/) | Easy |
 | [0075-sort-colors](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0075-sort-colors/) | Medium |
@@ -136,6 +138,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0011-container-with-most-water/) | Medium |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
 ## Timsort
 | Problem Name | Difficulty |
