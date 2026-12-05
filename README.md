@@ -18,6 +18,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
+| [0948-bag-of-tokens](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1089-duplicate-zeros](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1089-duplicate-zeros/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
@@ -74,6 +75,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0088-merge-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0169-majority-element/) | Easy |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
+| [0948-bag-of-tokens](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -94,6 +96,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0189-rotate-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
+| [0948-bag-of-tokens](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1089-duplicate-zeros](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1089-duplicate-zeros/) | Easy |
 ## Math
@@ -140,6 +143,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0011-container-with-most-water/) | Medium |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
+| [0948-bag-of-tokens](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0948-bag-of-tokens/) | Medium |
 ## Timsort
 | Problem Name | Difficulty |
 | ------- | ------- |
