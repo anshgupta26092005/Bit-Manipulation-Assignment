@@ -35,6 +35,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0074-search-a-2d-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0278-first-bad-version](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0278-first-bad-version/) | Easy |
+| [0367-valid-perfect-square](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0367-valid-perfect-square/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
@@ -105,6 +106,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0189-rotate-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0231-power-of-two/) | Easy |
 | [0319-bulb-switcher](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0319-bulb-switcher/) | Medium |
+| [0367-valid-perfect-square](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0367-valid-perfect-square/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
