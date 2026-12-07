@@ -113,6 +113,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0058-length-of-last-word](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0058-length-of-last-word/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 ## Primality Test
 | Problem Name | Difficulty |
