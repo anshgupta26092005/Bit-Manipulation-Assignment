@@ -17,6 +17,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0189-rotate-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0189-rotate-array/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
+| [0303-range-sum-query-immutable](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
 | [0948-bag-of-tokens](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -67,6 +68,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Sorting
@@ -151,4 +153,8 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0303-range-sum-query-immutable/) | Easy |
 <!---LeetCode Topics End-->
