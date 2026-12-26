@@ -18,6 +18,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0881-boats-to-save-people/) | Medium |
 | [0948-bag-of-tokens](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -37,6 +38,7 @@ C programming assignments based on bit manipulation, bitwise operators, binary r
 | [0240-search-a-2d-matrix-ii](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0278-first-bad-version](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0367-valid-perfect-square/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/anshgupta26092005/Bit-Manipulation-Assignment/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
